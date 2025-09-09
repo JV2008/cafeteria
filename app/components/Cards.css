@@ -1,5 +1,6 @@
 .cards-section {
   padding: 1.5rem;
+  background-color: #d8c590;
 }
 
 .cards-title {
@@ -80,3 +81,4 @@
 .card-button:hover {
   background: #d5b457; 
 }
+
